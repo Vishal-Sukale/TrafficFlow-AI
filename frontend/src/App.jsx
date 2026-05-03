@@ -19,7 +19,7 @@ function App() {
 
       const response = await axios.get(
 
-        `http://127.0.0.1:5000/traffic?start=${start}&end=${end}`
+        ` https://trafficflow-ai.onrender.com/traffic?start=${start}&end=${end}`
 
       );
 
